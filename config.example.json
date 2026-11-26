@@ -1,0 +1,45 @@
+{
+  "doubaoDir": "<你的播客音频目录>",
+  "videoDir": "<你的花生视频目录>",
+  "coverDir": "<你的封面目录>",
+  "cutDir": "<你的粗剪目录>",
+  "scriptsDir": "<你的工作区>\\scripts",
+  "whisperModel": "<你的工作区>\\work\\models\\faster-whisper-small",
+  "ffmpeg": "<你的ffmpeg.exe路径>",
+  "jianyingSkillRoot": "<你的jianying-editor技能目录>",
+  "jianyingDraftRoot": "<你的剪映草稿目录>",
+  "jianyingExeCandidates": [
+    "<你的剪映5.9主程序路径>"
+  ],
+  "cutMinutes": 3,
+  "cutToleranceSeconds": 5,
+  "dropFirstSeconds": 8,
+  "publishTime": "18:00",
+  "publishTimezone": "Asia/Shanghai",
+  "publishWindowHours": 2,
+  "platforms": [
+    "xhs",
+    "douyin",
+    "kuaishou",
+    "tiktok"
+  ],
+  "accounts": {
+    "xhs": "<你的小红书账号名>",
+    "douyin": "<你的抖音账号名>",
+    "kuaishou": "<你的快手账号名>",
+    "tiktok": "<你的TikTok账号名>"
+  },
+  "retry": {
+    "pageLoad": 3,
+    "pageLoadIntervalMs": 3000,
+    "upload": 2,
+    "download": 2,
+    "stallSeconds": 30
+  },
+  "aiDeclaration": {
+    "xhs": "笔记含AI合成内容",
+    "douyin": "内容由AI生成",
+    "kuaishou": "内容为AI生成",
+    "tiktok": "AI 生成的内容"
+  }
+}
